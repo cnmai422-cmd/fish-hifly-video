@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project_dir": "~/Videos/fish-hifly-video",
+  "python": "~/.codex/skills/fish-hifly-video/.venv/bin/python",
+  "output_dir": "outputs",
+  "credential_file": ".env",
+  "credential_env_name": "FISH_API_KEY",
+  "voice": {
+    "name": "我的本人声音",
+    "reference_audio": "clones/my-voice/reference.wav",
+    "reference_transcript": "clones/my-voice/reference.txt",
+    "tts_model": "s3-pro-free",
+    "speed": 0.9
+  },
+  "asr_model": "transcribe-2-pro",
+  "hifly": {
+    "server": "hifly",
+    "url": "https://hifly.cc/mcp",
+    "avatar_name": "你的数字人",
+    "material_name": "你的数字人-视频素材1",
+    "preferred_model": "V1.0"
+  },
+  "video": {
+    "aspect_ratio": "9:16",
+    "preferred_resolution": "1080p",
+    "subtitles": true,
+    "background_music": false,
+    "format": "mp4"
+  }
+}
