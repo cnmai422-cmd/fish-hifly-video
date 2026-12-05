@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fish × 飞影数字人口播"
+  short_description: "用本人克隆声音与飞影已配置数字人，从文案或音频制作中文字幕竖屏口播视频"
+  default_prompt: "使用 $fish-hifly-video，把我提供的文案或音频做成竖屏口播视频，使用本机配置的本人声音和数字人，并配中文字幕。"
