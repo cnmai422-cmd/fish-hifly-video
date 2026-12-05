@@ -1,0 +1,11 @@
+references/profile.json
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+outputs/
+clones/
+.DS_Store
+*.log
